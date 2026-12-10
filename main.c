@@ -2,7 +2,7 @@
 
 int main() {
     int k;
-    long long Tong_tien_dien = 0;
+    long long Tong_tien_dien;
 
     scanf("%d", &k);
 
