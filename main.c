@@ -7,6 +7,6 @@ int main() {
     for ( int i = 1; i <= n; i++)
     p =p*i;
   }
-  printf ("%lld",p)
+  printf ("%lld",p);
   return 0;
 }
